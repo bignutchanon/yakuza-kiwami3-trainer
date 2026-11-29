@@ -3,8 +3,10 @@
 โปรแกรมช่วยเล่นสำหรับ **Yakuza Kiwami 3 & Dark Ties (Steam)** แจกฟรีโดย [yakuzathai.com](https://yakuzathai.com/game/y3/)
 — เล่นคนเดียวเท่านั้น
 
-**ดาวน์โหลด:** [YakuzaKiwami3_Trainer_Plus55b.zip](https://github.com/bignutchanon/yakuza-kiwami3-trainer/releases/download/plus55b/YakuzaKiwami3_Trainer_Plus55b.zip)
-(Plus 55b · 29 พ.ย. 2026)
+**ดาวน์โหลด:** [YakuzaKiwami3_Trainer_Plus55d.zip](https://github.com/bignutchanon/yakuza-kiwami3-trainer/releases/download/plus55d/YakuzaKiwami3_Trainer_Plus55d.zip)
+(Plus 55d · 29 พ.ย. 2026)
+
+- ใหม่ใน Plus 55d: F2 ได้กุญแจตู้ล็อกเกอร์ครบทุกตู้จริง (คามุโรโจ 50 + ดาวน์ทาวน์ริวกิว 50) — Plus 55b ให้แค่ไอเทมกุญแจ ตู้ยังเปิดไม่ได้
 
 - 46 ตัวช่วยตามเทรนเนอร์ FLiNG v1.12 Plus 46 เขียนใหม่เป็นโค้ดของเราเอง + F1–F9 ปลดสกิลทั้งหมด กุญแจตู้ล็อกเกอร์
   ไอเทมครบชุด ไอเทมไม่ลด เงินไม่ลด EXP เต็ม
